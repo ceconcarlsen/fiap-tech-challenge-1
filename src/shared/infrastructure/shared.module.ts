@@ -4,9 +4,11 @@ import { TransactionManager } from '../application/transaction-manager';
 import { PrismaTransactionManager } from './database/prisma-transaction-manager';
 import { PrismaService } from './database/prisma.service';
 import { LoggingEventPublisher } from './events/logging-event-publisher';
+import { HealthController } from './http/health.controller';
 
 @Global()
 @Module({
+  controllers: [HealthController],
   providers: [
     PrismaService,
     { provide: TransactionManager, useClass: PrismaTransactionManager },
