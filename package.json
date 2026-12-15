@@ -22,8 +22,9 @@
     "prisma:migrate": "prisma migrate deploy",
     "prisma:seed": "ts-node src/seed.ts"
   },
-  "prisma": {
-    "seed": "ts-node src/seed.ts"
+  "overrides": {
+    "effect": "3.22.6",
+    "deepmerge-ts": "8.0.2"
   },
   "jest": {
     "moduleFileExtensions": [

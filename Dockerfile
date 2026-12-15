@@ -16,8 +16,12 @@ FROM node:22-alpine AS runtime
 ENV NODE_ENV=production \
     PORT=3000
 WORKDIR /app
-# OpenSSL is required by the Prisma query engine
-RUN apk add --no-cache openssl
+# OpenSSL is required by the Prisma query engine.
+# npm/npx/corepack are not needed at runtime and ship their own vulnerable dependencies
+# (flagged by Trivy), so they are removed to reduce the attack surface.
+RUN apk add --no-cache openssl \
+ && rm -rf /usr/local/lib/node_modules/npm /usr/local/lib/node_modules/corepack \
+           /usr/local/bin/npm /usr/local/bin/npx /usr/local/bin/corepack
 
 COPY --from=build --chown=node:node /app/node_modules ./node_modules
 COPY --from=build --chown=node:node /app/dist ./dist
