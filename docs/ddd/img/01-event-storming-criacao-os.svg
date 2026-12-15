@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 960" width="1600" height="960" font-family="'Segoe UI', Arial, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#343a40"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="40" y="96" width="140" height="34" rx="10" fill="#fff3bf" stroke="#343a40" stroke-width="1.5"/>
+<text x="110" y="117.55" font-size="13" text-anchor="middle" fill="#212529"><tspan x="110" dy="0">Ator</tspan></text>
+<rect x="190" y="96" width="140" height="34" rx="10" fill="#a5d8ff" stroke="#343a40" stroke-width="1.5"/>
+<text x="260" y="117.55" font-size="13" text-anchor="middle" fill="#212529"><tspan x="260" dy="0">Comando</tspan></text>
+<rect x="340" y="96" width="140" height="34" rx="10" fill="#ffec99" stroke="#343a40" stroke-width="1.5"/>
+<text x="410" y="117.55" font-size="13" text-anchor="middle" fill="#212529"><tspan x="410" dy="0">Agregado</tspan></text>
+<rect x="490" y="96" width="140" height="34" rx="10" fill="#ffc078" stroke="#343a40" stroke-width="1.5"/>
+<text x="560" y="117.55" font-size="13" text-anchor="middle" fill="#212529"><tspan x="560" dy="0">Evento de domínio</tspan></text>
+<rect x="640" y="96" width="140" height="34" rx="10" fill="#d0bfff" stroke="#343a40" stroke-width="1.5"/>
+<text x="710" y="117.55" font-size="13" text-anchor="middle" fill="#212529"><tspan x="710" dy="0">Política / regra</tspan></text>
+<rect x="790" y="96" width="140" height="34" rx="10" fill="#b2f2bb" stroke="#343a40" stroke-width="1.5"/>
+<text x="860" y="117.55" font-size="13" text-anchor="middle" fill="#212529"><tspan x="860" dy="0">Read model</tspan></text>
+<rect x="940" y="96" width="140" height="34" rx="10" fill="#ff8787" stroke="#343a40" stroke-width="1.5"/>
+<text x="1010" y="117.55" font-size="13" text-anchor="middle" fill="#212529"><tspan x="1010" dy="0">Hotspot / risco</tspan></text>
+<rect x="65" y="177" width="140" height="70" rx="10" fill="#fff3bf" stroke="#343a40" stroke-width="1.5"/>
+<text x="135" y="217.25" font-size="15" text-anchor="middle" fill="#212529"><tspan x="135" dy="0">Atendente</tspan></text>
+<rect x="260" y="160" width="190" height="104" rx="10" fill="#a5d8ff" stroke="#343a40" stroke-width="1.5"/>
+<text x="355" y="207.5" font-size="15" text-anchor="middle" fill="#212529"><tspan x="355" dy="0">Identificar cliente</tspan><tspan x="355" dy="19.5">por CPF/CNPJ</tspan></text>
+<rect x="480" y="160" width="190" height="104" rx="10" fill="#ffec99" stroke="#343a40" stroke-width="1.5"/>
+<text x="575" y="207.5" font-size="15" text-anchor="middle" fill="#212529"><tspan x="575" dy="0">Cliente</tspan><tspan x="575" dy="19.5">(Customer)</tspan></text>
+<rect x="700" y="160" width="190" height="104" rx="10" fill="#ffc078" stroke="#343a40" stroke-width="1.5"/>
+<text x="795" y="217.25" font-size="15" text-anchor="middle" fill="#212529"><tspan x="795" dy="0">Cliente identificado</tspan></text>
+<rect x="920" y="160" width="190" height="104" rx="10" fill="#d0bfff" stroke="#343a40" stroke-width="1.5"/>
+<text x="1015" y="197.75" font-size="15" text-anchor="middle" fill="#212529"><tspan x="1015" dy="0">Placa ainda não</tspan><tspan x="1015" dy="19.5">cadastrada? Cadastrar</tspan><tspan x="1015" dy="19.5">veículo do cliente</tspan></text>
+<rect x="1140" y="160" width="190" height="104" rx="10" fill="#ffc078" stroke="#343a40" stroke-width="1.5"/>
+<text x="1235" y="217.25" font-size="15" text-anchor="middle" fill="#212529"><tspan x="1235" dy="0">Veículo cadastrado</tspan></text>
+<rect x="65" y="327" width="140" height="70" rx="10" fill="#fff3bf" stroke="#343a40" stroke-width="1.5"/>
+<text x="135" y="367.25" font-size="15" text-anchor="middle" fill="#212529"><tspan x="135" dy="0">Atendente</tspan></text>
+<rect x="260" y="310" width="190" height="104" rx="10" fill="#a5d8ff" stroke="#343a40" stroke-width="1.5"/>
+<text x="355" y="357.5" font-size="15" text-anchor="middle" fill="#212529"><tspan x="355" dy="0">Abrir Ordem</tspan><tspan x="355" dy="19.5">de Serviço</tspan></text>
+<rect x="480" y="310" width="190" height="104" rx="10" fill="#ffec99" stroke="#343a40" stroke-width="1.5"/>
+<text x="575" y="357.5" font-size="15" text-anchor="middle" fill="#212529"><tspan x="575" dy="0">Ordem de Serviço</tspan><tspan x="575" dy="19.5">(ServiceOrder)</tspan></text>
+<rect x="700" y="310" width="190" height="104" rx="10" fill="#ffc078" stroke="#343a40" stroke-width="1.5"/>
+<text x="795" y="347.75" font-size="15" text-anchor="middle" fill="#212529"><tspan x="795" dy="0">OS aberta</tspan><tspan x="795" dy="19.5">[Recebida]</tspan><tspan x="795" dy="19.5">ServiceOrderOpened</tspan></text>
+<rect x="65" y="477" width="140" height="70" rx="10" fill="#fff3bf" stroke="#343a40" stroke-width="1.5"/>
+<text x="135" y="517.25" font-size="15" text-anchor="middle" fill="#212529"><tspan x="135" dy="0">Mecânico</tspan></text>
+<rect x="260" y="460" width="190" height="104" rx="10" fill="#a5d8ff" stroke="#343a40" stroke-width="1.5"/>
+<text x="355" y="517.25" font-size="15" text-anchor="middle" fill="#212529"><tspan x="355" dy="0">Iniciar diagnóstico</tspan></text>
+<rect x="480" y="460" width="190" height="104" rx="10" fill="#ffec99" stroke="#343a40" stroke-width="1.5"/>
+<text x="575" y="517.25" font-size="15" text-anchor="middle" fill="#212529"><tspan x="575" dy="0">Ordem de Serviço</tspan></text>
+<rect x="700" y="460" width="190" height="104" rx="10" fill="#ffc078" stroke="#343a40" stroke-width="1.5"/>
+<text x="795" y="497.75" font-size="15" text-anchor="middle" fill="#212529"><tspan x="795" dy="0">Diagnóstico iniciado</tspan><tspan x="795" dy="19.5">[Em diagnóstico]</tspan><tspan x="795" dy="19.5">DiagnosisStarted</tspan></text>
+<rect x="65" y="627" width="140" height="70" rx="10" fill="#fff3bf" stroke="#343a40" stroke-width="1.5"/>
+<text x="135" y="667.25" font-size="15" text-anchor="middle" fill="#212529"><tspan x="135" dy="0">Mecânico</tspan></text>
+<rect x="260" y="610" width="190" height="104" rx="10" fill="#a5d8ff" stroke="#343a40" stroke-width="1.5"/>
+<text x="355" y="657.5" font-size="15" text-anchor="middle" fill="#212529"><tspan x="355" dy="0">Incluir serviços,</tspan><tspan x="355" dy="19.5">peças e insumos</tspan></text>
+<rect x="480" y="610" width="190" height="104" rx="10" fill="#ffec99" stroke="#343a40" stroke-width="1.5"/>
+<text x="575" y="667.25" font-size="15" text-anchor="middle" fill="#212529"><tspan x="575" dy="0">Ordem de Serviço</tspan></text>
+<rect x="700" y="610" width="190" height="104" rx="10" fill="#ffc078" stroke="#343a40" stroke-width="1.5"/>
+<text x="795" y="657.5" font-size="15" text-anchor="middle" fill="#212529"><tspan x="795" dy="0">Itens incluídos</tspan><tspan x="795" dy="19.5">na OS</tspan></text>
+<rect x="920" y="610" width="190" height="104" rx="10" fill="#d0bfff" stroke="#343a40" stroke-width="1.5"/>
+<text x="1015" y="638" font-size="15" text-anchor="middle" fill="#212529"><tspan x="1015" dy="0">Serviço precisa estar</tspan><tspan x="1015" dy="19.5">ativo; peça só entra</tspan><tspan x="1015" dy="19.5">se houver estoque;</tspan><tspan x="1015" dy="19.5">preço é congelado</tspan></text>
+<rect x="1140" y="610" width="190" height="104" rx="10" fill="#b2f2bb" stroke="#343a40" stroke-width="1.5"/>
+<text x="1235" y="657.5" font-size="15" text-anchor="middle" fill="#212529"><tspan x="1235" dy="0">Catálogo de serviços</tspan><tspan x="1235" dy="19.5">e estoque disponível</tspan></text>
+<rect x="65" y="777" width="140" height="70" rx="10" fill="#fff3bf" stroke="#343a40" stroke-width="1.5"/>
+<text x="135" y="817.25" font-size="15" text-anchor="middle" fill="#212529"><tspan x="135" dy="0">Atendente</tspan></text>
+<rect x="260" y="760" width="190" height="104" rx="10" fill="#a5d8ff" stroke="#343a40" stroke-width="1.5"/>
+<text x="355" y="817.25" font-size="15" text-anchor="middle" fill="#212529"><tspan x="355" dy="0">Gerar orçamento</tspan></text>
+<rect x="480" y="760" width="190" height="104" rx="10" fill="#ffec99" stroke="#343a40" stroke-width="1.5"/>
+<text x="575" y="817.25" font-size="15" text-anchor="middle" fill="#212529"><tspan x="575" dy="0">Ordem de Serviço</tspan></text>
+<rect x="700" y="760" width="190" height="104" rx="10" fill="#ffc078" stroke="#343a40" stroke-width="1.5"/>
+<text x="795" y="797.75" font-size="15" text-anchor="middle" fill="#212529"><tspan x="795" dy="0">Orçamento gerado</tspan><tspan x="795" dy="19.5">[Aguardando aprovação]</tspan><tspan x="795" dy="19.5">BudgetIssued</tspan></text>
+<rect x="920" y="760" width="190" height="104" rx="10" fill="#d0bfff" stroke="#343a40" stroke-width="1.5"/>
+<text x="1015" y="797.75" font-size="15" text-anchor="middle" fill="#212529"><tspan x="1015" dy="0">Total = Σ serviços</tspan><tspan x="1015" dy="19.5">+ Σ peças/insumos</tspan><tspan x="1015" dy="19.5">(automático)</tspan></text>
+<rect x="1140" y="760" width="190" height="104" rx="10" fill="#b2f2bb" stroke="#343a40" stroke-width="1.5"/>
+<text x="1235" y="797.75" font-size="15" text-anchor="middle" fill="#212529"><tspan x="1235" dy="0">Orçamento disponível</tspan><tspan x="1235" dy="19.5">para o cliente</tspan><tspan x="1235" dy="19.5">(API pública)</tspan></text>
+<polyline points="205,212 260,212" fill="none" stroke="#343a40" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="450,212 480,212" fill="none" stroke="#343a40" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="670,212 700,212" fill="none" stroke="#343a40" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="890,212 920,212" fill="none" stroke="#343a40" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="1110,212 1140,212" fill="none" stroke="#343a40" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="205,362 260,362" fill="none" stroke="#343a40" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="450,362 480,362" fill="none" stroke="#343a40" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="670,362 700,362" fill="none" stroke="#343a40" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="205,512 260,512" fill="none" stroke="#343a40" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="450,512 480,512" fill="none" stroke="#343a40" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="670,512 700,512" fill="none" stroke="#343a40" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="205,662 260,662" fill="none" stroke="#343a40" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="450,662 480,662" fill="none" stroke="#343a40" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="670,662 700,662" fill="none" stroke="#343a40" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="890,662 920,662" fill="none" stroke="#343a40" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="1110,662 1140,662" fill="none" stroke="#343a40" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="205,812 260,812" fill="none" stroke="#343a40" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="450,812 480,812" fill="none" stroke="#343a40" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="670,812 700,812" fill="none" stroke="#343a40" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="890,812 920,812" fill="none" stroke="#343a40" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="1110,812 1140,812" fill="none" stroke="#343a40" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="40" y="48" font-size="28" fill="#212529" font-weight="700"><tspan x="40" dy="0">Event Storming 1 — Criação da Ordem de Serviço</tspan></text>
+<text x="40" y="73" font-size="15" fill="#495057"><tspan x="40" dy="0">Do atendimento ao orçamento disponível para aprovação. Eventos em português (linguagem ubíqua) com o nome usado no código.</tspan></text>
+</svg>

@@ -20,3 +20,6 @@ Thumbs.db
 # logs
 *.log
 npm-debug.log*
+
+# generated pages used to print the diagrams to PDF
+docs/ddd/_*.html

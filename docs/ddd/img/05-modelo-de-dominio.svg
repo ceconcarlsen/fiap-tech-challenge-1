@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 960" width="1600" height="960" font-family="'Segoe UI', Arial, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#343a40"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="30" y="100" width="900" height="600" rx="10" fill="#fffaf0" stroke="#e8590c" stroke-width="1.5" stroke-dasharray="8 6"/>
+<text x="480" y="405.6" font-size="16" text-anchor="middle" fill="#212529"><tspan x="480" dy="0"></tspan></text>
+<rect x="60" y="150" width="380" height="330" rx="10" fill="#ffec99" stroke="#343a40" stroke-width="1.5"/>
+<text x="74" y="179" font-size="15" text-anchor="start" fill="#212529"><tspan x="74" dy="0" font-weight="600">«Aggregate Root» ServiceOrder (Ordem de Serviço)</tspan><tspan x="74" dy="19.5"></tspan><tspan x="74" dy="19.5">id, number, status: ServiceOrderStatus</tspan><tspan x="74" dy="19.5">customerId, vehicleId (referências)</tspan><tspan x="74" dy="19.5">notes, createdAt, version</tspan><tspan x="74" dy="19.5"></tspan><tspan x="74" dy="19.5">startDiagnosis()</tspan><tspan x="74" dy="19.5">issueBudget(): Budget</tspan><tspan x="74" dy="19.5">approveBudget() / rejectBudget()</tspan><tspan x="74" dy="19.5">complete() / deliver()</tspan><tspan x="74" dy="19.5">estimatedTotal: Money</tspan><tspan x="74" dy="19.5">executionMinutes</tspan></text>
+<rect x="520" y="150" width="360" height="100" rx="10" fill="#ffffff" stroke="#343a40" stroke-width="1.5"/>
+<text x="534" y="178" font-size="14" text-anchor="start" fill="#212529"><tspan x="534" dy="0" font-weight="600">«Value Object» ServiceItem</tspan><tspan x="534" dy="18.2">serviceId, name, unitPrice: Money, quantity</tspan></text>
+<rect x="520" y="280" width="360" height="100" rx="10" fill="#ffffff" stroke="#343a40" stroke-width="1.5"/>
+<text x="534" y="308" font-size="14" text-anchor="start" fill="#212529"><tspan x="534" dy="0" font-weight="600">«Value Object» PartItem (peça/insumo)</tspan><tspan x="534" dy="18.2">partId, name, unitPrice: Money, quantity</tspan></text>
+<rect x="520" y="410" width="360" height="100" rx="10" fill="#ffffff" stroke="#343a40" stroke-width="1.5"/>
+<text x="534" y="438" font-size="14" text-anchor="start" fill="#212529"><tspan x="534" dy="0" font-weight="600">«Value Object» Budget (Orçamento)</tspan><tspan x="534" dy="18.2">total: Money, issuedAt</tspan><tspan x="534" dy="18.2">decision: APPROVED | REJECTED, decidedAt</tspan></text>
+<rect x="520" y="540" width="360" height="100" rx="10" fill="#ffffff" stroke="#343a40" stroke-width="1.5"/>
+<text x="534" y="568" font-size="14" text-anchor="start" fill="#212529"><tspan x="534" dy="0" font-weight="600">«Value Object» StatusChange (histórico)</tspan><tspan x="534" dy="18.2">status, changedAt</tspan></text>
+<rect x="60" y="540" width="380" height="130" rx="10" fill="#ffffff" stroke="#343a40" stroke-width="1.5"/>
+<text x="74" y="568" font-size="14" text-anchor="start" fill="#212529"><tspan x="74" dy="0" font-weight="600">«Enum» ServiceOrderStatus</tspan><tspan x="74" dy="18.2">RECEIVED, IN_DIAGNOSIS,</tspan><tspan x="74" dy="18.2">AWAITING_APPROVAL, IN_PROGRESS,</tspan><tspan x="74" dy="18.2">COMPLETED, DELIVERED</tspan></text>
+<rect x="1040" y="130" width="520" height="140" rx="10" fill="#e7f5ff" stroke="#343a40" stroke-width="1.5"/>
+<text x="1054" y="158" font-size="14" text-anchor="start" fill="#212529"><tspan x="1054" dy="0" font-weight="600">«Aggregate Root» RepairService (Serviço) — Catálogo</tspan><tspan x="1054" dy="18.2">name, description, price: Money</tspan><tspan x="1054" dy="18.2">estimatedMinutes, active</tspan></text>
+<rect x="1040" y="290" width="520" height="170" rx="10" fill="#e7f5ff" stroke="#343a40" stroke-width="1.5"/>
+<text x="1054" y="318" font-size="14" text-anchor="start" fill="#212529"><tspan x="1054" dy="0" font-weight="600">«Aggregate Root» Part (Peça/Insumo) — Estoque</tspan><tspan x="1054" dy="18.2">sku, name, type: PART | SUPPLY, price: Money</tspan><tspan x="1054" dy="18.2">stockQuantity, minimumStock, version</tspan><tspan x="1054" dy="18.2">restock(), withdraw()  — estoque nunca negativo</tspan><tspan x="1054" dy="18.2">isBelowMinimum</tspan></text>
+<rect x="1040" y="560" width="520" height="130" rx="10" fill="#e7f5ff" stroke="#343a40" stroke-width="1.5"/>
+<text x="1054" y="588" font-size="14" text-anchor="start" fill="#212529"><tspan x="1054" dy="0" font-weight="600">«Aggregate Root» Customer (Cliente) — Cadastro</tspan><tspan x="1054" dy="18.2">id, name, email, phone</tspan><tspan x="1054" dy="18.2">document: Document (CPF/CNPJ)</tspan><tspan x="1054" dy="18.2">referenciado por customerId na OS</tspan></text>
+<rect x="1040" y="710" width="520" height="130" rx="10" fill="#e7f5ff" stroke="#343a40" stroke-width="1.5"/>
+<text x="1054" y="738" font-size="14" text-anchor="start" fill="#212529"><tspan x="1054" dy="0" font-weight="600">«Aggregate Root» Vehicle (Veículo) — Cadastro</tspan><tspan x="1054" dy="18.2">licensePlate: LicensePlate, brand, model, year</tspan><tspan x="1054" dy="18.2">customerId (dono)</tspan><tspan x="1054" dy="18.2">referenciado por vehicleId na OS</tspan></text>
+<rect x="30" y="760" width="900" height="150" rx="10" fill="#fff9db" stroke="#343a40" stroke-width="1.5"/>
+<text x="44" y="788" font-size="14" text-anchor="start" fill="#212529"><tspan x="44" dy="0" font-weight="600">«Value Objects compartilhados» (src/shared/domain)</tspan><tspan x="44" dy="18.2">Document — CPF/CNPJ com dígitos verificadores (inclui CNPJ alfanumérico)</tspan><tspan x="44" dy="18.2">LicensePlate — placa antiga (ABC1234) ou Mercosul (ABC1D23)</tspan><tspan x="44" dy="18.2">Money — valores em centavos inteiros</tspan></text>
+<polyline points="440,266.44444444444446 520,246" fill="none" stroke="#343a40" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="440,321.3333333333333 520,324" fill="none" stroke="#343a40" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="440,376.22222222222223 544.8275862068965,410" fill="none" stroke="#343a40" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="440,431.1111111111111 618.1818181818181,540" fill="none" stroke="#343a40" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="250,480 250,540" fill="none" stroke="#343a40" stroke-width="1.6" stroke-dasharray="7 5" marker-end="url(#ah)"/>
+<polyline points="880,200 1040,200" fill="none" stroke="#343a40" stroke-width="1.6" stroke-dasharray="7 5" marker-end="url(#ah)"/>
+<rect x="914.4" y="188.5" width="91.2" height="23" rx="4" fill="#ffffff" opacity="0.92"/>
+<text x="960" y="205" font-size="13" text-anchor="middle" fill="#495057"><tspan x="960" dy="0">snapshot de</tspan></text>
+<polyline points="880,343.5 1040,355.5" fill="none" stroke="#343a40" stroke-width="1.6" stroke-dasharray="7 5" marker-end="url(#ah)"/>
+<rect x="914.4" y="338" width="91.2" height="23" rx="4" fill="#ffffff" opacity="0.92"/>
+<text x="960" y="354.5" font-size="13" text-anchor="middle" fill="#495057"><tspan x="960" dy="0">snapshot de</tspan></text>
+<text x="40" y="48" font-size="28" fill="#212529" font-weight="700"><tspan x="40" dy="0">Modelo de domínio — Agregados, Entidades e Objetos de Valor</tspan></text>
+<text x="40" y="73" font-size="15" fill="#495057"><tspan x="40" dy="0">Agregados referenciam outros agregados apenas por id. Itens da OS guardam um snapshot (nome e preço) do catálogo.</tspan></text>
+<text x="50" y="128" font-size="18" fill="#d9480f" font-weight="700"><tspan x="50" dy="0">Agregado Ordem de Serviço</tspan></text>
+</svg>

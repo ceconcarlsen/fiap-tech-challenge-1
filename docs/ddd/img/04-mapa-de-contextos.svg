@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 860" width="1500" height="860" font-family="'Segoe UI', Arial, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#343a40"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="560" y="330" width="380" height="200" rx="10" fill="#fff4e6" stroke="#343a40" stroke-width="1.5"/>
+<text x="750" y="380.7" font-size="17" text-anchor="middle" fill="#212529"><tspan x="750" dy="0" font-weight="600">«Core Domain»</tspan><tspan x="750" dy="22.1">Ordem de Serviço</tspan><tspan x="750" dy="22.1">service-order</tspan><tspan x="750" dy="22.1"></tspan><tspan x="750" dy="22.1">OS, Orçamento, Status,</tspan><tspan x="750" dy="22.1">Histórico, Tempo de execução</tspan></text>
+<rect x="60" y="100" width="340" height="170" rx="10" fill="#e7f5ff" stroke="#343a40" stroke-width="1.5"/>
+<text x="230" y="146.75" font-size="17" text-anchor="middle" fill="#212529"><tspan x="230" dy="0" font-weight="600">«Supporting»</tspan><tspan x="230" dy="22.1">Cadastro</tspan><tspan x="230" dy="22.1">registry</tspan><tspan x="230" dy="22.1"></tspan><tspan x="230" dy="22.1">Cliente (CPF/CNPJ), Veículo</tspan></text>
+<rect x="1100" y="100" width="340" height="170" rx="10" fill="#e7f5ff" stroke="#343a40" stroke-width="1.5"/>
+<text x="1270" y="146.75" font-size="17" text-anchor="middle" fill="#212529"><tspan x="1270" dy="0" font-weight="600">«Supporting»</tspan><tspan x="1270" dy="22.1">Catálogo e Estoque</tspan><tspan x="1270" dy="22.1">catalog</tspan><tspan x="1270" dy="22.1"></tspan><tspan x="1270" dy="22.1">Serviço, Peça/Insumo, Estoque</tspan></text>
+<rect x="60" y="640" width="340" height="150" rx="10" fill="#f1f3f5" stroke="#343a40" stroke-width="1.5"/>
+<text x="230" y="676.75" font-size="17" text-anchor="middle" fill="#212529"><tspan x="230" dy="0" font-weight="600">«Generic»</tspan><tspan x="230" dy="22.1">Identidade e Acesso</tspan><tspan x="230" dy="22.1">identity</tspan><tspan x="230" dy="22.1"></tspan><tspan x="230" dy="22.1">Usuário, Login, JWT</tspan></text>
+<rect x="1100" y="640" width="340" height="150" rx="10" fill="#ffc9c9" stroke="#343a40" stroke-width="1.5" stroke-dasharray="8 6"/>
+<text x="1270" y="709.9000000000001" font-size="17" text-anchor="middle" fill="#212529"><tspan x="1270" dy="0">Cliente da oficina</tspan><tspan x="1270" dy="22.1">(app / integração externa)</tspan></text>
+<rect x="560" y="690" width="380" height="110" rx="10" fill="#fff9db" stroke="#343a40" stroke-width="1.5"/>
+<text x="750" y="730.75" font-size="15" text-anchor="middle" fill="#212529"><tspan x="750" dy="0">Kernel compartilhado (shared)</tspan><tspan x="750" dy="19.5">Document, LicensePlate, Money,</tspan><tspan x="750" dy="19.5">AggregateRoot, DomainError, portas</tspan></text>
+<polyline points="400,265.09615384615387 560,340.4807692307692" fill="none" stroke="#343a40" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="358.8" y="282.78846153846155" width="242.4" height="40" rx="4" fill="#ffffff" opacity="0.92"/>
+<text x="480" y="299.28846153846155" font-size="13" text-anchor="middle" fill="#495057"><tspan x="480" dy="0">U → D  Cliente-Fornecedor</tspan><tspan x="480" dy="17">CustomerService / VehicleService</tspan></text>
+<polyline points="1100,265.09615384615387 940,340.4807692307692" fill="none" stroke="#343a40" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="906" y="274.28846153846155" width="228" height="57" rx="4" fill="#ffffff" opacity="0.92"/>
+<text x="1020" y="290.78846153846155" font-size="13" text-anchor="middle" fill="#495057"><tspan x="1020" dy="0">U → D  Cliente-Fornecedor</tspan><tspan x="1020" dy="17">+ ACL: OrderItemResolver</tspan><tspan x="1020" dy="17">PartService (baixa de estoque)</tspan></text>
+<polyline points="366.8421052631579,640 567.5438596491229,530" fill="none" stroke="#343a40" stroke-width="1.6" stroke-dasharray="7 5" marker-end="url(#ah)"/>
+<rect x="381.9929824561404" y="556.5" width="170.4" height="57" rx="4" fill="#ffffff" opacity="0.92"/>
+<text x="467.1929824561404" y="573" font-size="13" text-anchor="middle" fill="#495057"><tspan x="467.1929824561404" dy="0">JwtAuthGuard protege</tspan><tspan x="467.1929824561404" dy="17">/api/admin/** de todos</tspan><tspan x="467.1929824561404" dy="17">os contextos</tspan></text>
+<polyline points="1133.157894736842,640 932.4561403508771,530" fill="none" stroke="#343a40" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="933.2070175438597" y="565" width="199.20000000000002" height="40" rx="4" fill="#ffffff" opacity="0.92"/>
+<text x="1032.8070175438597" y="581.5" font-size="13" text-anchor="middle" fill="#495057"><tspan x="1032.8070175438597" dy="0">OHS / Linguagem Publicada</tspan><tspan x="1032.8070175438597" dy="17">/api/public/service-orders</tspan></text>
+<text x="40" y="48" font-size="28" fill="#212529" font-weight="700"><tspan x="40" dy="0">Mapa de Contextos (Bounded Contexts)</tspan></text>
+<text x="40" y="73" font-size="15" fill="#495057"><tspan x="40" dy="0">Monólito modular: cada contexto é um módulo NestJS em src/modules/&lt;contexto&gt;. U = upstream, D = downstream.</tspan></text>
+</svg>

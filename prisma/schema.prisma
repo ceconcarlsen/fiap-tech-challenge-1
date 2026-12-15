@@ -1,0 +1,174 @@
+generator client {
+  provider      = "prisma-client-js"
+  binaryTargets = ["native", "linux-musl-openssl-3.0.x"]
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ---------- Identity ----------
+
+model User {
+  id           String   @id @default(uuid()) @db.Uuid
+  name         String
+  email        String   @unique
+  passwordHash String   @map("password_hash")
+  createdAt    DateTime @default(now()) @map("created_at")
+
+  @@map("users")
+}
+
+// ---------- Registry (customers and vehicles) ----------
+
+enum DocumentType {
+  CPF
+  CNPJ
+}
+
+model Customer {
+  id           String         @id @default(uuid()) @db.Uuid
+  name         String
+  document     String         @unique
+  documentType DocumentType   @map("document_type")
+  email        String?
+  phone        String?
+  createdAt    DateTime       @default(now()) @map("created_at")
+  updatedAt    DateTime       @updatedAt @map("updated_at")
+  vehicles     Vehicle[]
+  orders       ServiceOrder[]
+
+  @@map("customers")
+}
+
+model Vehicle {
+  id           String         @id @default(uuid()) @db.Uuid
+  licensePlate String         @unique @map("license_plate")
+  brand        String
+  model        String
+  year         Int
+  customerId   String         @map("customer_id") @db.Uuid
+  customer     Customer       @relation(fields: [customerId], references: [id], onDelete: Restrict)
+  createdAt    DateTime       @default(now()) @map("created_at")
+  updatedAt    DateTime       @updatedAt @map("updated_at")
+  orders       ServiceOrder[]
+
+  @@index([customerId])
+  @@map("vehicles")
+}
+
+// ---------- Catalog (services, parts and supplies) ----------
+
+model RepairService {
+  id               String   @id @default(uuid()) @db.Uuid
+  name             String   @unique
+  description      String?
+  priceCents       Int      @map("price_cents")
+  estimatedMinutes Int?     @map("estimated_minutes")
+  active           Boolean  @default(true)
+  createdAt        DateTime @default(now()) @map("created_at")
+  updatedAt        DateTime @updatedAt @map("updated_at")
+
+  @@map("repair_services")
+}
+
+enum PartType {
+  PART
+  SUPPLY
+}
+
+model Part {
+  id            String   @id @default(uuid()) @db.Uuid
+  sku           String   @unique
+  name          String
+  type          PartType
+  priceCents    Int      @map("price_cents")
+  stockQuantity Int      @map("stock_quantity")
+  minimumStock  Int      @default(0) @map("minimum_stock")
+  /// Optimistic locking: incremented on every update.
+  version       Int      @default(0)
+  createdAt     DateTime @default(now()) @map("created_at")
+  updatedAt     DateTime @updatedAt @map("updated_at")
+
+  @@map("parts")
+}
+
+// ---------- Service order ----------
+
+enum ServiceOrderStatus {
+  RECEIVED
+  IN_DIAGNOSIS
+  AWAITING_APPROVAL
+  IN_PROGRESS
+  COMPLETED
+  DELIVERED
+}
+
+enum BudgetDecision {
+  APPROVED
+  REJECTED
+}
+
+model ServiceOrder {
+  id                String                      @id @default(uuid()) @db.Uuid
+  number            Int                         @unique @default(autoincrement())
+  customerId        String                      @map("customer_id") @db.Uuid
+  customer          Customer                    @relation(fields: [customerId], references: [id], onDelete: Restrict)
+  vehicleId         String                      @map("vehicle_id") @db.Uuid
+  vehicle           Vehicle                     @relation(fields: [vehicleId], references: [id], onDelete: Restrict)
+  status            ServiceOrderStatus
+  notes             String?
+  budgetTotalCents  Int?                        @map("budget_total_cents")
+  budgetIssuedAt    DateTime?                   @map("budget_issued_at")
+  budgetDecision    BudgetDecision?             @map("budget_decision")
+  budgetDecidedAt   DateTime?                   @map("budget_decided_at")
+  /// Optimistic locking for the aggregate.
+  version           Int                         @default(0)
+  createdAt         DateTime                    @default(now()) @map("created_at")
+  updatedAt         DateTime                    @updatedAt @map("updated_at")
+  services          ServiceOrderServiceItem[]
+  parts             ServiceOrderPartItem[]
+  statusHistory     ServiceOrderStatusHistory[]
+
+  @@index([status])
+  @@index([customerId])
+  @@map("service_orders")
+}
+
+model ServiceOrderServiceItem {
+  id             String       @id @default(uuid()) @db.Uuid
+  serviceOrderId String       @map("service_order_id") @db.Uuid
+  serviceOrder   ServiceOrder @relation(fields: [serviceOrderId], references: [id], onDelete: Cascade)
+  serviceId      String       @map("service_id") @db.Uuid
+  name           String
+  unitPriceCents Int          @map("unit_price_cents")
+  quantity       Int
+
+  @@index([serviceOrderId])
+  @@map("service_order_services")
+}
+
+model ServiceOrderPartItem {
+  id             String       @id @default(uuid()) @db.Uuid
+  serviceOrderId String       @map("service_order_id") @db.Uuid
+  serviceOrder   ServiceOrder @relation(fields: [serviceOrderId], references: [id], onDelete: Cascade)
+  partId         String       @map("part_id") @db.Uuid
+  name           String
+  unitPriceCents Int          @map("unit_price_cents")
+  quantity       Int
+
+  @@index([serviceOrderId])
+  @@map("service_order_parts")
+}
+
+model ServiceOrderStatusHistory {
+  id             String             @id @default(uuid()) @db.Uuid
+  serviceOrderId String             @map("service_order_id") @db.Uuid
+  serviceOrder   ServiceOrder       @relation(fields: [serviceOrderId], references: [id], onDelete: Cascade)
+  status         ServiceOrderStatus
+  changedAt      DateTime           @map("changed_at")
+
+  @@index([serviceOrderId])
+  @@map("service_order_status_history")
+}

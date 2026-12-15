@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 700" width="1400" height="700" font-family="'Segoe UI', Arial, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#343a40"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="40" y="220" width="300" height="140" rx="10" fill="#d0ebff" stroke="#343a40" stroke-width="1.5"/>
+<text x="190" y="266" font-size="15" text-anchor="middle" fill="#212529"><tspan x="190" dy="0">[Pessoa]</tspan><tspan x="190" dy="19.5">Cliente da oficina</tspan><tspan x="190" dy="19.5">Acompanha a OS e aprova</tspan><tspan x="190" dy="19.5">ou rejeita o orçamento</tspan></text>
+<rect x="40" y="500" width="300" height="140" rx="10" fill="#d0ebff" stroke="#343a40" stroke-width="1.5"/>
+<text x="190" y="546" font-size="15" text-anchor="middle" fill="#212529"><tspan x="190" dy="0">[Pessoa]</tspan><tspan x="190" dy="19.5">Atendente / Mecânico / Gestor</tspan><tspan x="190" dy="19.5">Abre OS, faz diagnóstico,</tspan><tspan x="190" dy="19.5">gerencia cadastros e estoque</tspan></text>
+<rect x="620" y="200" width="380" height="180" rx="10" fill="#1971c2" stroke="#343a40" stroke-width="1.5"/>
+<text x="810" y="254" font-size="16" text-anchor="middle" fill="#ffffff"><tspan x="810" dy="0">[Sistema de software]</tspan><tspan x="810" dy="20.8">Sistema Integrado de Atendimento</tspan><tspan x="810" dy="20.8">e Execução de Serviços</tspan><tspan x="810" dy="20.8"></tspan><tspan x="810" dy="20.8">API REST (MVP back-end)</tspan></text>
+<rect x="1180" y="220" width="200" height="140" rx="10" fill="#f1f3f5" stroke="#343a40" stroke-width="1.5" stroke-dasharray="8 6"/>
+<text x="1280" y="276.7" font-size="14" text-anchor="middle" fill="#212529"><tspan x="1280" dy="0">[Externo — fora do MVP]</tspan><tspan x="1280" dy="18.2">App / portal</tspan><tspan x="1280" dy="18.2">do cliente</tspan></text>
+<polyline points="340,290 620,290" fill="none" stroke="#343a40" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="362.4" y="261.5" width="235.20000000000002" height="57" rx="4" fill="#ffffff" opacity="0.92"/>
+<text x="480" y="278" font-size="13" text-anchor="middle" fill="#495057"><tspan x="480" dy="0">Consulta andamento e</tspan><tspan x="480" dy="17">decide orçamento</tspan><tspan x="480" dy="17">[HTTPS, API pública + CPF/CNPJ]</tspan></text>
+<polyline points="340,502.258064516129 620,375.80645161290323" fill="none" stroke="#343a40" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="420" y="419.0322580645161" width="120" height="40" rx="4" fill="#ffffff" opacity="0.92"/>
+<text x="480" y="435.5322580645161" font-size="13" text-anchor="middle" fill="#495057"><tspan x="480" dy="0">Opera a oficina</tspan><tspan x="480" dy="17">[HTTPS + JWT]</tspan></text>
+<polyline points="1180,290 1000,290" fill="none" stroke="#343a40" stroke-width="1.6" stroke-dasharray="7 5" marker-end="url(#ah)"/>
+<rect x="1019.2" y="278.5" width="141.6" height="23" rx="4" fill="#ffffff" opacity="0.92"/>
+<text x="1090" y="295" font-size="13" text-anchor="middle" fill="#495057"><tspan x="1090" dy="0">Usa /api/public/**</tspan></text>
+<text x="40" y="48" font-size="28" fill="#212529" font-weight="700"><tspan x="40" dy="0">C4 — Nível 1: Diagrama de Contexto</tspan></text>
+</svg>
