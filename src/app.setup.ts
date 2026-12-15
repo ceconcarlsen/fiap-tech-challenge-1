@@ -1,5 +1,6 @@
 import { INestApplication, ValidationPipe } from '@nestjs/common';
 import { DocumentBuilder, SwaggerModule } from '@nestjs/swagger';
+import { DomainExceptionFilter } from './shared/infrastructure/http/domain-exception.filter';
 
 /**
  * HTTP pipeline shared by the real application (main.ts) and the integration tests,
@@ -14,6 +15,7 @@ export function setupApp(app: INestApplication): void {
       transform: true,
     }),
   );
+  app.useGlobalFilters(new DomainExceptionFilter());
 
   const config = new DocumentBuilder()
     .setTitle('Auto Repair Shop API')
