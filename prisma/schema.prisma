@@ -60,7 +60,7 @@ model Vehicle {
 
 // ---------- Catalog (services, parts and supplies) ----------
 
-model Service {
+model RepairService {
   id               String   @id @default(uuid()) @db.Uuid
   name             String   @unique
   description      String?
@@ -70,7 +70,7 @@ model Service {
   createdAt        DateTime @default(now()) @map("created_at")
   updatedAt        DateTime @updatedAt @map("updated_at")
 
-  @@map("services")
+  @@map("repair_services")
 }
 
 enum PartType {

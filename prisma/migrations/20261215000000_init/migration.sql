@@ -53,7 +53,7 @@ CREATE TABLE "vehicles" (
 );
 
 -- CreateTable
-CREATE TABLE "services" (
+CREATE TABLE "repair_services" (
     "id" UUID NOT NULL,
     "name" TEXT NOT NULL,
     "description" TEXT,
@@ -63,7 +63,7 @@ CREATE TABLE "services" (
     "created_at" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP,
     "updated_at" TIMESTAMP(3) NOT NULL,
 
-    CONSTRAINT "services_pkey" PRIMARY KEY ("id")
+    CONSTRAINT "repair_services_pkey" PRIMARY KEY ("id")
 );
 
 -- CreateTable
@@ -148,7 +148,7 @@ CREATE UNIQUE INDEX "vehicles_license_plate_key" ON "vehicles"("license_plate");
 CREATE INDEX "vehicles_customer_id_idx" ON "vehicles"("customer_id");
 
 -- CreateIndex
-CREATE UNIQUE INDEX "services_name_key" ON "services"("name");
+CREATE UNIQUE INDEX "repair_services_name_key" ON "repair_services"("name");
 
 -- CreateIndex
 CREATE UNIQUE INDEX "parts_sku_key" ON "parts"("sku");
