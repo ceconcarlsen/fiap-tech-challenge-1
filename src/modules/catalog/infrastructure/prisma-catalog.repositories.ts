@@ -130,7 +130,7 @@ export class PrismaPartRepository extends PartRepository {
 
   async list(filter?: { belowMinimum?: boolean }): Promise<Part[]> {
     const where: Prisma.PartWhereInput | undefined = filter?.belowMinimum
-      ? { stockQuantity: { lte: this.prisma.part.fields.minimumStock } }
+      ? { stockQuantity: { lte: this.prisma.root.part.fields.minimumStock } }
       : undefined;
     const rows = await this.prisma.client.part.findMany({ where, orderBy: { name: 'asc' } });
     return rows.map(toPart);
