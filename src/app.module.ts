@@ -1,8 +1,9 @@
 import { Module } from '@nestjs/common';
 import { ConfigModule } from '@nestjs/config';
+import { IdentityModule } from './modules/identity/identity.module';
 import { SharedModule } from './shared/infrastructure/shared.module';
 
 @Module({
-  imports: [ConfigModule.forRoot({ isGlobal: true }), SharedModule],
+  imports: [ConfigModule.forRoot({ isGlobal: true }), SharedModule, IdentityModule],
 })
 export class AppModule {}
